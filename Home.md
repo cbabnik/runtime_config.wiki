@@ -8,11 +8,11 @@ Files
 * plugins/ don't forget this folder! vimrc is already configured to work with these plugins and therefore needs them.
 * test/ this currently just has a file to test vim highlighting regex.
 
-Programs configured
+Programs configured (I intend to later turn the list into a set of links going to descriptive pages explaining what I've done in each.)
 * Bash
 * Vim
 * Screen
 * Git
-I intend to later turn the list above into a set of links going to descriptive pages explaining what I've done in each.
+
 
 Wiki last updated December 31st, 2016
